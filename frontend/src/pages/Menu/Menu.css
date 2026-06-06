@@ -1,0 +1,92 @@
+.menu-page {
+    min-height: 70vh;
+    padding: 40px 0 20px;
+}
+
+.menu-header {
+    text-align: center;
+    margin-bottom: 40px;
+    padding: 16px 0;
+}
+
+.menu-header h1 {
+    font-size: clamp(26px, 5vw, 58px);
+    font-weight: 800;
+    letter-spacing: -1.5px;
+    line-height: 1.1;
+    background: linear-gradient(135deg, #ffffff 0%, #ffffff 40%, var(--accent-orange) 70%, #ff4500 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    position: relative;
+    display: inline-block;
+}
+
+.menu-header h1::after {
+    content: '';
+    display: block;
+    width: 60px;
+    height: 4px;
+    background: var(--accent-orange);
+    border-radius: 10px;
+    margin: 12px auto 0;
+    box-shadow: 0 0 16px var(--accent-orange-glow);
+}
+
+.menu-search-active {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 14px 20px;
+    background: rgba(255, 107, 53, 0.08);
+    border: 1px solid rgba(255, 107, 53, 0.3);
+    border-radius: 12px;
+    margin-bottom: 30px;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.menu-search-active p {
+    color: var(--text-secondary);
+    font-size: 14px;
+}
+
+.menu-search-active p span {
+    color: var(--accent-orange);
+    font-weight: 700;
+}
+
+.menu-search-active button {
+    background: transparent;
+    border: 1px solid var(--accent-orange);
+    color: var(--accent-orange);
+    padding: 7px 16px;
+    border-radius: 50px;
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    white-space: nowrap;
+}
+
+.menu-search-active button:hover {
+    background: var(--accent-orange);
+    color: white;
+}
+
+/* ─── RESPONSIVE ─────────────────────────── */
+@media (max-width: 768px) {
+    .menu-page { padding: 28px 0 16px; }
+    .menu-header { margin-bottom: 30px; }
+}
+
+@media (max-width: 480px) {
+    .menu-page { padding: 22px 0 12px; }
+    .menu-header { margin-bottom: 24px; padding: 10px 0; }
+    .menu-search-active { flex-direction: column; text-align: center; padding: 14px; }
+    .menu-search-active button { width: 100%; }
+}
+
+@media (max-width: 375px) {
+    .menu-header h1::after { width: 44px; }
+}

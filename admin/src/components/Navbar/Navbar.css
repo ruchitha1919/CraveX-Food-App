@@ -1,0 +1,21 @@
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 4%;
+}
+
+.navbar .logo{
+    width: max(10%,80px);
+}
+
+.navbar .logo-text{
+    font-size: 32px;
+    font-weight: 700;
+    color: #ff6347;
+    font-family: 'Outfit', sans-serif;
+}
+
+.navbar .profile{
+    width: 40px;
+}
